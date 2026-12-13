@@ -4,38 +4,32 @@ Website for Jacinto Bermudez's business: **floor tile**, **bathroom remodels** a
 
 **Live site:** https://bryan1bermudez.github.io/Millennium-Flooring-Remodeling/
 
-## Design: "The Wall"
+## Design
 
-The whole site is laid out like a tiled wall: photos and colored tiles on a grid, with light
-"grout" gaps between them. Colors are terracotta, navy, sand and pool blue. Headings use
-Rozha One and body text uses Work Sans. To tweak colors or fonts, edit the variables in the
-`:root` block at the top of `css/styles.css`.
+Warm terracotta, cream and deep green, with Fraunces (serif) headings and Source Sans 3 body
+text. To tweak colors or fonts, edit the variables in the `:root` block at the top of
+`css/styles.css`.
 
 ## How it's built
 
-Plain HTML, CSS and JavaScript, plus one small Python script that writes the two pages.
+Plain HTML, CSS and JavaScript. No build tools.
 
 ```
-build.py            writes index.html and work.html (edit this, not the .html files)
+index.html          home page (services, a few favorite photos, about, contact)
+work.html           every project photo, with Floor Tile / Bathrooms / Pools filters
 css/styles.css      all styling
-js/main.js          photo viewer, work filters, contact form
-images/             project photos (.webp), favicon, share image
+js/main.js          mobile menu, photo filters, photo viewer, contact form
+images/             project photos (.webp) and share image
 marketing/          QR code and printable 4x6 QR card
 CONTENT-NEEDED.md   checklist of info still to collect
 ```
 
-Pages:
-- `index.html`: home (the wall, services, about, how it works, contact)
-- `work.html`: every project photo, with filters
-
 ## Adding photos
 
 1. Compress the photo to WebP (max 1400px on the long side) and put it in `images/`.
-2. Add a line to the `PHOTOS` list in `build.py` (file name, tile size, category, caption, alt text, width, height, show on home page or not).
-3. Add the file name to `WORK_ORDER` where you want it to appear on the Work page.
-4. Run `python3 build.py`.
-
-Categories: `tile`, `bath`, `pool`.
+2. Copy one `<figure class="shot">` block in `work.html`, change the file name, alt text,
+   caption and size. `data-cat` can hold any of `tile`, `bath`, `pool` (space separated).
+3. To show it on the home page too, copy the same block into the gallery in `index.html`.
 
 ## Viewing it locally
 
@@ -56,7 +50,8 @@ git push origin main main:gh-pages
 A custom domain (for example `millenniumflooring.com`, about $10–20 a year) can be connected later under **Settings → Pages**.
 
 ## Still to do
-- [ ] Pool photos and an owner photo
+- [x] Pool photos
+- [ ] An owner photo
 - [ ] Real customer reviews
 - [ ] Connect the contact form to an email service (e.g. [Formspree](https://formspree.io), free tier)
 - [ ] Google Business Profile, linked from the site

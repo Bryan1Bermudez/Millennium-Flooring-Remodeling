@@ -1,19 +1,25 @@
 <!doctype html>
+<!--
+  Main site page.
+  - Text in [square brackets] (wrapped in <span class="todo">) is placeholder content
+    still waiting on real details. See CONTENT-NEEDED.md for the full checklist.
+  - Highlight every placeholder:      index.html?todo
+-->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Our Work | Millennium Flooring Remodeling</title>
-  <meta name="description" content="Photos of finished floor tile, bathroom and pool projects by Millennium Flooring Remodeling, Jacinto Bermudez. Free estimates. Se habla español.">
+  <meta name="description" content="Photos of finished floor tile, bathroom remodel and pool projects by Millennium Flooring Remodeling, Jacinto Bermudez. Free estimates. Se habla español.">
+
   <link rel="canonical" href="https://bryan1bermudez.github.io/Millennium-Flooring-Remodeling/work.html">
-  <meta name="theme-color" content="#b5452a">
-  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#a04726">
 
   <!-- How the link looks when shared (WhatsApp, Facebook, texts) -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Millennium Flooring Remodeling">
-  <meta property="og:title" content="Our Work | Millennium Flooring Remodeling">
-  <meta property="og:description" content="Photos of finished floor tile, bathroom and pool projects by Millennium Flooring Remodeling, Jacinto Bermudez. Free estimates. Se habla español.">
+  <meta property="og:title" content="Millennium Flooring Remodeling | Floor Tile, Bathrooms &amp; Pools">
+  <meta property="og:description" content="Floor tile, bathroom remodels and pools by Jacinto Bermudez. 20+ years experience. Free estimates. Se habla español.">
   <meta property="og:url" content="https://bryan1bermudez.github.io/Millennium-Flooring-Remodeling/work.html">
   <meta property="og:image" content="https://bryan1bermudez.github.io/Millennium-Flooring-Remodeling/images/share.jpg">
   <meta property="og:image:width" content="1200">
@@ -22,94 +28,240 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="topbar">
-    <a class="brand" href="index.html" aria-label="Millennium Flooring Remodeling, home"><svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true"><rect x="0" y="0" width="13" height="13" fill="#b5452a"/><rect x="15" y="0" width="13" height="13" fill="#16324f"/><rect x="0" y="15" width="13" height="13" fill="#e2d3bb"/><rect x="15" y="15" width="13" height="13" fill="#5fd0e0"/></svg><span class="brand-name">Millennium Flooring Remodeling</span></a>
-    <nav class="topnav" aria-label="Main">
-      <a class="keep" href="work.html" aria-current="page">Our work</a>
-      <a href="index.html#services">Services</a>
-      <a href="index.html#about">About</a>
-      <a href="index.html#contact">Free estimate</a>
-      <a class="call" href="tel:+17868738233">Call<span class="num"> 786-873-8233</span></a>
-    </nav>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Home">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="2" y="2" width="13" height="13" rx="2"/>
+          <rect x="17" y="2" width="13" height="13" rx="2" class="alt"/>
+          <rect x="2" y="17" width="13" height="13" rx="2" class="alt"/>
+          <rect x="17" y="17" width="13" height="13" rx="2"/>
+        </svg>
+        <span class="brand-name">Millennium<small>Flooring Remodeling</small></span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="index.html#services">Services</a>
+        <a href="work.html" aria-current="page">Our Work</a>
+        <a href="index.html#process">How It Works</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact" class="btn btn-small">Free Estimate</a>
+      </nav>
+    </div>
   </header>
 
   <main id="main">
-    <section class="wall" aria-labelledby="work-h">
-      <div class="t white pad head w4">
-        <p class="kicker">Our work</p>
-        <h1 id="work-h" style="font-size:clamp(38px,5vw,76px)">Every tile on this wall, he set.</h1>
-        <p>Floors, bathrooms and pools by Jacinto Bermudez. Tap any photo to see it large.</p>
-      </div>
-      <div class="t sand pad w2">
-        <p class="kicker">Show me</p>
-        <div class="filters" role="group" aria-label="Filter projects">
-          <button class="filter is-active" data-filter="all">All</button>
-          <button class="filter" data-filter="tile">Floor tile</button>
-          <button class="filter" data-filter="bath">Bathrooms</button>
-          <!-- Add back once there are pool photos:
-          <button class="filter" data-filter="pool">Pools</button> -->
+    <section class="section work-page" id="work">
+      <div class="container">
+        <header class="section-head section-head-row">
+          <div>
+            <p class="eyebrow">Our work</p>
+            <h1>Every project, start to finish.</h1>
+            <p class="lead">Floors, bathrooms and pools by Jacinto Bermudez. Tap any photo to see it large.</p>
+          </div>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button class="filter is-active" data-filter="all">All</button>
+            <button class="filter" data-filter="tile">Floor Tile</button>
+            <button class="filter" data-filter="bath">Bathrooms</button>
+            <button class="filter" data-filter="pool">Pools</button>
+          </div>
+        </header>
+
+        <div class="gallery">
+          <figure class="shot" data-cat="bath tile">
+            <a href="images/master-bath-gray-stone-shower.webp" class="shot-link"><img src="images/master-bath-gray-stone-shower.webp" alt="Master bathroom with a gray stone shower wall, sliding glass door, freestanding tub and large-format polished floor tile" width="1050" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Bathroom</span>Master bath: gray stone shower, glass slider &amp; large-format floor</figcaption>
+          </figure>
+          <figure class="shot" data-cat="bath">
+            <a href="images/marble-shower-glass-enclosure.webp" class="shot-link"><img src="images/marble-shower-glass-enclosure.webp" alt="Walk-in shower with large marble-look porcelain slabs, frameless glass and a tall recessed niche" width="630" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Bathroom</span>Marble-look walk-in shower with frameless glass</figcaption>
+          </figure>
+          <figure class="shot" data-cat="bath">
+            <a href="images/geometric-tile-powder-room.webp" class="shot-link"><img src="images/geometric-tile-powder-room.webp" alt="Powder room covered floor to ceiling in geometric diamond tile with gold lines, floating vanity and brass fixtures" width="1050" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Bathroom</span>Geometric glass tile with gold inlay</figcaption>
+          </figure>
+          <figure class="shot" data-cat="bath">
+            <a href="images/curbless-shower-toilet-wall.webp" class="shot-link"><img src="images/curbless-shower-toilet-wall.webp" alt="Curbless shower with a gray stone wall and floor, linear drain and white marble-look wall tile" width="1400" height="630" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Bathroom</span>Curbless shower with linear drain</figcaption>
+          </figure>
+          <figure class="shot" data-cat="bath tile">
+            <a href="images/marble-bath-freestanding-tub.webp" class="shot-link"><img src="images/marble-bath-freestanding-tub.webp" alt="Bathroom with marble-look porcelain slab walls, freestanding tub and large white floor tile" width="630" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Bathroom</span>Marble-look slabs around a freestanding tub</figcaption>
+          </figure>
+          <figure class="shot" data-cat="bath">
+            <a href="images/wood-look-shower-vaulted.webp" class="shot-link"><img src="images/wood-look-shower-vaulted.webp" alt="Shower with textured wood-look wall tile up a vaulted gable wall, recessed niche and large-format floor" width="1050" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Bathroom</span>Wood-look tile shower under a vaulted ceiling</figcaption>
+          </figure>
+          <figure class="shot" data-cat="bath tile">
+            <a href="images/marble-bath-double-vanity.webp" class="shot-link"><img src="images/marble-bath-double-vanity.webp" alt="Double vanity set against a marble-look slab wall, with large-format white floor tile" width="630" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Bathroom</span>Double vanity wall &amp; large-format floor</figcaption>
+          </figure>
+          <figure class="shot" data-cat="bath tile">
+            <a href="images/linear-drain-shower-floor.webp" class="shot-link"><img src="images/linear-drain-shower-floor.webp" alt="Gray stone shower floor with a linear drain set flush into large polished porcelain floor tile" width="1400" height="631" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Floor Tile</span>Stone shower floor meets polished porcelain</figcaption>
+          </figure>
+          <figure class="shot" data-cat="bath">
+            <a href="images/marble-shower-tall-niche.webp" class="shot-link"><img src="images/marble-shower-tall-niche.webp" alt="Marble-look shower wall with a tall recessed niche, brushed gold rain head and hand shower" width="630" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Bathroom</span>Full-height niche, book-matched veining</figcaption>
+          </figure>
+          <figure class="shot" data-cat="bath">
+            <a href="images/striped-tile-shower-long-niche.webp" class="shot-link"><img src="images/striped-tile-shower-long-niche.webp" alt="Shower in ribbed white wall tile with a long wall-to-wall recessed niche and large-format floor" width="1050" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Bathroom</span>Ribbed tile shower with wall-to-wall niche</figcaption>
+          </figure>
+          <figure class="shot" data-cat="bath tile">
+            <a href="images/marble-master-bath-double-vanity.webp" class="shot-link"><img src="images/marble-master-bath-double-vanity.webp" alt="Master bathroom with marble-look slab walls, floating wood double vanity with lit mirrors and a freestanding tub" width="630" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Bathroom</span>Marble-look master bath: floating double vanity &amp; tub</figcaption>
+          </figure>
+          <figure class="shot" data-cat="bath">
+            <a href="images/marble-shower-lit-niche-tub.webp" class="shot-link"><img src="images/marble-shower-lit-niche-tub.webp" alt="Marble-look walk-in shower with frameless glass, a lit recessed niche and a freestanding tub beside it" width="630" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Bathroom</span>Glass shower with lit niche, freestanding tub</figcaption>
+          </figure>
+          <figure class="shot" data-cat="bath">
+            <a href="images/frameless-glass-marble-shower-gold.webp" class="shot-link"><img src="images/frameless-glass-marble-shower-gold.webp" alt="Frameless glass shower in marble-look porcelain slabs with brushed gold fixtures and a tall niche" width="630" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Bathroom</span>Frameless glass, marble-look slabs, brushed gold</figcaption>
+          </figure>
+          <figure class="shot" data-cat="bath tile">
+            <a href="images/spa-master-bath-curbless-shower.webp" class="shot-link"><img src="images/spa-master-bath-curbless-shower.webp" alt="Large master bathroom with a curbless glass walk-in shower, built-in bench, freestanding tub and large-format floor tile" width="1050" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Bathroom</span>Open spa bath: curbless shower, bench &amp; tub</figcaption>
+          </figure>
+          <figure class="shot" data-cat="bath tile">
+            <a href="images/black-white-marble-shower-wood-floor.webp" class="shot-link"><img src="images/black-white-marble-shower-wood-floor.webp" alt="Shower in bold black and white marble-look tile with a glass door and wood-look floor tile" width="631" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Bathroom</span>Bold black &amp; white marble shower, wood-look floor</figcaption>
+          </figure>
+          <figure class="shot" data-cat="bath tile">
+            <a href="images/patterned-tile-bath-marble-shower.webp" class="shot-link"><img src="images/patterned-tile-bath-marble-shower.webp" alt="Bathroom with patterned gray and white tile on the floor and shower wall, marble-look shower and gray vanity" width="1400" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Bathroom</span>Patterned tile floor &amp; wall with marble shower</figcaption>
+          </figure>
+          <figure class="shot" data-cat="bath">
+            <a href="images/marble-shower-wood-look-accent.webp" class="shot-link"><img src="images/marble-shower-wood-look-accent.webp" alt="Shower with black and white marble-look tile, a wood-look accent wall and a white marble-look floor" width="630" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Bathroom</span>Black &amp; white marble with a wood-look accent wall</figcaption>
+          </figure>
+          <figure class="shot" data-cat="bath">
+            <a href="images/marble-shower-glass-door.webp" class="shot-link"><img src="images/marble-shower-glass-door.webp" alt="Black and white marble-look shower with a frameless glass door, grab bar and wood-look floor" width="630" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Bathroom</span>Marble-look shower with glass door &amp; grab bar</figcaption>
+          </figure>
+          <figure class="shot" data-cat="bath">
+            <a href="images/blue-glass-mosaic-shower.webp" class="shot-link"><img src="images/blue-glass-mosaic-shower.webp" alt="Shower with a blue glass mosaic wall around the window, frameless glass door and gray wall tile" width="787" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Bathroom</span>Blue glass mosaic shower wall</figcaption>
+          </figure>
+          <figure class="shot" data-cat="bath">
+            <a href="images/large-format-wall-tile-leveling.webp" class="shot-link"><img src="images/large-format-wall-tile-leveling.webp" alt="Large-format wall tile being set with a leveling clip system around a recessed niche" width="630" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">In progress</span>Large-format wall tile going up, dead level</figcaption>
+          </figure>
+          <figure class="shot" data-cat="pool">
+            <a href="images/travertine-pool-stacked-stone-spa.webp" class="shot-link"><img src="images/travertine-pool-stacked-stone-spa.webp" alt="New pool with travertine coping, a stacked-stone wall and a raised spa in blue glass mosaic" width="1400" height="630" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Pool</span>Travertine coping, stacked-stone wall &amp; mosaic spa</figcaption>
+          </figure>
+          <figure class="shot" data-cat="pool">
+            <a href="images/plunge-pool-raised-spa-deck.webp" class="shot-link"><img src="images/plunge-pool-raised-spa-deck.webp" alt="Small plunge pool with a raised spa spilling into it, stone coping and a wood deck" width="1400" height="631" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Pool</span>Plunge pool &amp; raised spa on a wood deck</figcaption>
+          </figure>
+          <figure class="shot" data-cat="pool">
+            <a href="images/pool-spa-natural-stone-deck.webp" class="shot-link"><img src="images/pool-spa-natural-stone-deck.webp" alt="Pool with an attached round spa, mosaic waterline and a natural stone coping and deck" width="630" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Pool</span>Pool &amp; spa with natural stone deck</figcaption>
+          </figure>
+          <figure class="shot" data-cat="pool">
+            <a href="images/pool-loungers-mosaic-spa-ring.webp" class="shot-link"><img src="images/pool-loungers-mosaic-spa-ring.webp" alt="Sun shelf with in-pool loungers and a round spa outlined in blue mosaic, set into a stone deck" width="1400" height="630" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Pool</span>In-pool loungers and a mosaic spa ring</figcaption>
+          </figure>
+          <figure class="shot" data-cat="pool">
+            <a href="images/spa-ring-stone-deck.webp" class="shot-link"><img src="images/spa-ring-stone-deck.webp" alt="Round spa with blue mosaic bands, surrounded by a natural stone deck cut in a circle" width="630" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Pool</span>Mosaic spa ring set into the stone deck</figcaption>
+          </figure>
+          <figure class="shot" data-cat="pool">
+            <a href="images/round-spa-glass-tile-stone.webp" class="shot-link"><img src="images/round-spa-glass-tile-stone.webp" alt="Round spa finished in glass tile with steps and a natural stone surround" width="630" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Pool</span>Round spa in glass tile with stone surround</figcaption>
+          </figure>
+          <figure class="shot" data-cat="pool">
+            <a href="images/raised-spa-blue-mosaic.webp" class="shot-link"><img src="images/raised-spa-blue-mosaic.webp" alt="Raised square spa covered in blue glass mosaic tile with a stone cap" width="630" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Pool</span>Raised spa wrapped in blue glass mosaic</figcaption>
+          </figure>
+          <figure class="shot" data-cat="pool">
+            <a href="images/blue-mosaic-spa-overhead.webp" class="shot-link"><img src="images/blue-mosaic-spa-overhead.webp" alt="Square spa with stepped seats tiled in blue glass mosaic, seen from above" width="1400" height="630" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Pool</span>Blue mosaic spa, from above</figcaption>
+          </figure>
+          <figure class="shot" data-cat="pool">
+            <a href="images/pool-glass-mosaic-water-wall.webp" class="shot-link"><img src="images/pool-glass-mosaic-water-wall.webp" alt="Raised water wall covered in blue glass mosaic above a new pool" width="630" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Pool</span>Glass-mosaic water wall over the pool</figcaption>
+          </figure>
+          <figure class="shot" data-cat="pool">
+            <a href="images/plunge-pool-spa-stone-coping.webp" class="shot-link"><img src="images/plunge-pool-spa-stone-coping.webp" alt="Rectangular plunge pool with a spa at one end and light stone coping" width="631" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">Pool</span>Plunge pool with spa, stone coping</figcaption>
+          </figure>
+          <figure class="shot" data-cat="pool">
+            <a href="images/spa-spillway-glass-tile.webp" class="shot-link"><img src="images/spa-spillway-glass-tile.webp" alt="Spa under construction with a glass-tile spillway wall and brick paver deck" width="630" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">In progress</span>Spa with glass-tile spillway wall</figcaption>
+          </figure>
+          <figure class="shot" data-cat="pool">
+            <a href="images/freeform-pool-waterline-tile.webp" class="shot-link"><img src="images/freeform-pool-waterline-tile.webp" alt="Freeform pool shell with mosaic waterline tile and a raised glass-tile wall being installed" width="630" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">In progress</span>Freeform pool: waterline tile going in</figcaption>
+          </figure>
+          <figure class="shot" data-cat="pool">
+            <a href="images/pool-shell-blue-waterline.webp" class="shot-link"><img src="images/pool-shell-blue-waterline.webp" alt="Empty pool shell with a blue mosaic waterline band" width="631" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">In progress</span>Shell with blue waterline tile</figcaption>
+          </figure>
+          <figure class="shot" data-cat="pool">
+            <a href="images/waterfront-pool-shell-steps.webp" class="shot-link"><img src="images/waterfront-pool-shell-steps.webp" alt="New concrete pool shell with entry steps on a waterfront lot" width="1400" height="631" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">In progress</span>Waterfront pool shell with steps</figcaption>
+          </figure>
+          <figure class="shot" data-cat="pool">
+            <a href="images/pool-shell-deck-waterfront.webp" class="shot-link"><img src="images/pool-shell-deck-waterfront.webp" alt="Concrete pool shell and deck beside the water" width="630" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">In progress</span>Shell and deck, by the water</figcaption>
+          </figure>
+          <figure class="shot" data-cat="pool">
+            <a href="images/pool-shell-walls-formed.webp" class="shot-link"><img src="images/pool-shell-walls-formed.webp" alt="Concrete pool shell with formed walls, before tile" width="631" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">In progress</span>Walls formed and poured</figcaption>
+          </figure>
+          <figure class="shot" data-cat="pool">
+            <a href="images/concrete-deck-steps-poured.webp" class="shot-link"><img src="images/concrete-deck-steps-poured.webp" alt="Freshly poured concrete slab and steps next to a house" width="1400" height="630" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">In progress</span>Concrete deck &amp; steps, poured on site</figcaption>
+          </figure>
+          <figure class="shot" data-cat="pool">
+            <a href="images/pool-rebar-steel-cage.webp" class="shot-link"><img src="images/pool-rebar-steel-cage.webp" alt="Rebar steel cage inside wood forms for a new pool, before concrete" width="630" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">In progress</span>The steel: rebar before the shell is poured</figcaption>
+          </figure>
+          <figure class="shot" data-cat="pool">
+            <a href="images/pool-dig-wood-forms.webp" class="shot-link"><img src="images/pool-dig-wood-forms.webp" alt="Excavated pool with wood forms being built, before the steel goes in" width="630" height="1400" loading="lazy" decoding="async"></a>
+            <figcaption><span class="shot-cat">In progress</span>Day one: the dig and the forms</figcaption>
+          </figure>
         </div>
       </div>
-      <figure class="t shot h2" data-cat="bath">
-        <a href="images/marble-shower-glass-enclosure.webp" class="shot-link"><img src="images/marble-shower-glass-enclosure.webp" alt="Walk-in shower with large marble-look porcelain slabs, frameless glass and a tall recessed niche" width="630" height="1400" loading="lazy" decoding="async"></a>
-        <figcaption><span class="shot-cat">Bathroom</span><span class="cap">Marble walk-in shower</span></figcaption>
-      </figure>
-      <figure class="t shot w2" data-cat="bath tile">
-        <a href="images/linear-drain-shower-floor.webp" class="shot-link"><img src="images/linear-drain-shower-floor.webp" alt="Gray stone shower floor with a linear drain set flush into large polished porcelain floor tile" width="1400" height="631" loading="lazy" decoding="async"></a>
-        <figcaption><span class="shot-cat">Bathroom</span><span class="cap">Stone shower floor, linear drain</span></figcaption>
-      </figure>
-      <figure class="t shot" data-cat="bath">
-        <a href="images/striped-tile-shower-long-niche.webp" class="shot-link"><img src="images/striped-tile-shower-long-niche.webp" alt="Shower in ribbed white wall tile with a long wall-to-wall recessed niche and large-format floor" width="1050" height="1400" loading="lazy" decoding="async"></a>
-        <figcaption><span class="shot-cat">Bathroom</span><span class="cap">Ribbed tile, wall-to-wall niche</span></figcaption>
-      </figure>
-      <figure class="t shot h2" data-cat="bath tile">
-        <a href="images/master-bath-gray-stone-shower.webp" class="shot-link"><img src="images/master-bath-gray-stone-shower.webp" alt="Master bathroom with a gray stone shower wall, sliding glass door, freestanding tub and large-format polished floor tile" width="1050" height="1400" loading="lazy" decoding="async"></a>
-        <figcaption><span class="shot-cat">Bathroom</span><span class="cap">Master bath, gray stone shower</span></figcaption>
-      </figure>
-      <figure class="t shot h2" data-cat="bath">
-        <a href="images/wood-look-shower-vaulted.webp" class="shot-link"><img src="images/wood-look-shower-vaulted.webp" alt="Shower with textured wood-look wall tile up a vaulted gable wall, recessed niche and large-format floor" width="1050" height="1400" loading="lazy" decoding="async"></a>
-        <figcaption><span class="shot-cat">Bathroom</span><span class="cap">Wood-look shower, vaulted ceiling</span></figcaption>
-      </figure>
-      <figure class="t shot h2" data-cat="bath tile">
-        <a href="images/marble-bath-freestanding-tub.webp" class="shot-link"><img src="images/marble-bath-freestanding-tub.webp" alt="Bathroom with marble-look porcelain slab walls, freestanding tub and large white floor tile" width="630" height="1400" loading="lazy" decoding="async"></a>
-        <figcaption><span class="shot-cat">Bathroom</span><span class="cap">Slab walls &amp; freestanding tub</span></figcaption>
-      </figure>
-      <figure class="t shot h2" data-cat="bath tile">
-        <a href="images/marble-bath-double-vanity.webp" class="shot-link"><img src="images/marble-bath-double-vanity.webp" alt="Double vanity set against a marble-look slab wall, with large-format white floor tile" width="630" height="1400" loading="lazy" decoding="async"></a>
-        <figcaption><span class="shot-cat">Bathroom</span><span class="cap">Double vanity, large-format floor</span></figcaption>
-      </figure>
-      <figure class="t shot h2 phone-wide" data-cat="bath">
-        <a href="images/marble-shower-tall-niche.webp" class="shot-link"><img src="images/marble-shower-tall-niche.webp" alt="Marble-look shower wall with a tall recessed niche, brushed gold rain head and hand shower" width="630" height="1400" loading="lazy" decoding="async"></a>
-        <figcaption><span class="shot-cat">Bathroom</span><span class="cap">Full-height niche</span></figcaption>
-      </figure>
-      <figure class="t shot" data-cat="bath">
-        <a href="images/geometric-tile-powder-room.webp" class="shot-link"><img src="images/geometric-tile-powder-room.webp" alt="Powder room covered floor to ceiling in geometric diamond tile with gold lines, floating vanity and brass fixtures" width="1050" height="1400" loading="lazy" decoding="async"></a>
-        <figcaption><span class="shot-cat">Bathroom</span><span class="cap">Geometric glass tile, gold inlay</span></figcaption>
-      </figure>
-      <figure class="t shot w2" data-cat="bath">
-        <a href="images/curbless-shower-toilet-wall.webp" class="shot-link"><img src="images/curbless-shower-toilet-wall.webp" alt="Curbless shower with a gray stone wall and floor, linear drain and white marble-look wall tile" width="1400" height="630" loading="lazy" decoding="async"></a>
-        <figcaption><span class="shot-cat">Bathroom</span><span class="cap">Curbless shower</span></figcaption>
-      </figure>
-      <div class="t solid pool w2"><span class="label">Pool photos coming soon</span></div>
-      <div class="t terra pad w4 card">
-        <h2 style="font-size:clamp(32px,3.6vw,56px)">Like what you see?</h2>
-        <div>
-          <a class="tel" href="tel:+17868738233">786-873-8233</a>
-          <small>Call or text · Free estimates · Se habla español</small>
-          <div class="actions"><a class="btn btn-light" href="index.html#contact">Get a free estimate</a></div>
+    </section>
+
+    <section class="section section-alt work-cta">
+      <div class="container work-cta-inner">
+        <h2>Like what you see?</h2>
+        <p>Free estimates. Se habla español.</p>
+        <div class="hero-actions">
+          <a href="index.html#contact" class="btn">Get a Free Estimate</a>
+          <a href="tel:+17868738233" class="btn btn-ghost">Call 786-873-8233</a>
         </div>
       </div>
     </section>
   </main>
 
+  <!-- ============ FOOTER ============ -->
   <footer class="site-footer">
-    <p><strong>Millennium Flooring Remodeling</strong> · Floor tile · Bathrooms · Pools · South Florida · <a href="tel:+17868738233">786-873-8233</a></p>
-    <p>&copy; <span data-year></span> Millennium Flooring Remodeling · OSHA 30 certified · Se habla español</p>
+    <div class="container footer-inner">
+      <div>
+        <strong>Millennium Flooring Remodeling</strong>
+        <p>Floor tile &middot; Bathroom remodels &middot; Pools<br><span class="todo">South Florida</span> &middot; <a href="tel:+17868738233">786-873-8233</a></p>
+      </div>
+      <!-- TODO: add "Licensed & insured" + license # here once confirmed -->
+      <p class="fine">&copy; <span data-year></span> Millennium Flooring Remodeling. OSHA 30 certified.</p>
+    </div>
   </footer>
 
   <script src="js/main.js"></script>

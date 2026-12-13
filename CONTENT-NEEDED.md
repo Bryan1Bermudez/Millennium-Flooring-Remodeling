@@ -24,7 +24,7 @@ and the names of the companies he's subcontracted for (needs their OK).
 
 ## 📸 Photos (most important)
 - [x] **10 bathroom / floor photos** added to the gallery (Dec 2026)
-- [ ] **Pool photos** (sent in chat, still need to be added)
+- [x] **Pool photos** (19 added to the Work page)
 - [ ] **Before and after** pairs, if any
 - [ ] A **photo of Jacinto** (on the job is great)
 - [ ] For each photo: what it was and roughly where (e.g. "Master shower, Doral")
