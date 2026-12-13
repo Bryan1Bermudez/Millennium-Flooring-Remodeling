@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bryan1bermudez.github.io/Father-s-business-website--bryan/sitemap.xml
+Sitemap: https://bryan1bermudez.github.io/Millennium-Flooring-Remodeling/sitemap.xml
