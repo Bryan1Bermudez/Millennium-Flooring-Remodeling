@@ -69,7 +69,8 @@ A custom domain (e.g. `millenniumflooring.com`, about $10–20 a year) can be co
 ## Still to do
 - [ ] Fill in real business info (see `CONTENT-NEEDED.md`)
 - [x] Choose a design direction (Craftsman)
-- [ ] Add real project photos and an owner photo
+- [x] Add real project photos (10 bathroom photos)
+- [ ] Add pool photos and an owner photo
 - [ ] Connect the contact form to an email service (e.g. [Formspree](https://formspree.io), free tier)
 - [ ] Logo (or keep the tile icon)
 - [ ] Google Business Profile, linked from the site

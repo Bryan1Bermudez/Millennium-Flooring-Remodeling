@@ -253,25 +253,20 @@ img { max-width: 100%; display: block; }
 }
 
 .hero-art { position: relative; }
-.mosaic {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  gap: 6px;
-  padding: 6px;
-  background: var(--grout);
+.hero-photo {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  margin-left: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 65%;
+  border: 6px solid var(--surface);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
-  transform: rotate(-3deg);
-  aspect-ratio: 1;
+  transform: rotate(-2deg);
 }
-.mosaic i { border-radius: calc(var(--radius-small) / 2); background: var(--tile-4); }
-/* hand-picked pattern so it reads like a laid tile design, not random noise */
-.mosaic i:nth-child(6n+1), .mosaic i:nth-child(6n) { background: var(--tile-3); }
-.mosaic i:nth-child(-n+6), .mosaic i:nth-child(n+31) { background: var(--tile-1); }
-.mosaic i:nth-child(8), .mosaic i:nth-child(11), .mosaic i:nth-child(26), .mosaic i:nth-child(29) { background: var(--tile-2); }
-.mosaic i:nth-child(15), .mosaic i:nth-child(16), .mosaic i:nth-child(21), .mosaic i:nth-child(22) { background: var(--tile-5); }
-.mosaic i:nth-child(9), .mosaic i:nth-child(10), .mosaic i:nth-child(27), .mosaic i:nth-child(28),
-.mosaic i:nth-child(14), .mosaic i:nth-child(20), .mosaic i:nth-child(17), .mosaic i:nth-child(23) { background: var(--tile-3); }
 
 .hero-badge {
   position: absolute;
@@ -407,22 +402,30 @@ img { max-width: 100%; display: block; }
 .filter:hover { border-color: var(--brand); }
 .filter.is-active { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); }
 
+/* Masonry-style columns so tall and wide photos both show uncropped */
 .gallery {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  grid-auto-rows: 260px;
-  gap: 1rem;
+  columns: 3;
+  column-gap: 1rem;
 }
 .shot {
   position: relative;
-  margin: 0;
+  margin: 0 0 1rem;
   border-radius: var(--radius);
   overflow: hidden;
   background-color: var(--bg-alt);
+  break-inside: avoid;
 }
-.shot.wide { grid-column: span 2; }
 .shot.is-hidden { display: none; }
-.shot img { width: 100%; height: 100%; object-fit: cover; }
+.shot-link { display: block; cursor: zoom-in; }
+.shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 520px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.shot-link:hover img, .shot-link:focus-visible img { transform: scale(1.03); }
 .shot figcaption {
   position: absolute;
   inset: auto 0 0 0;
@@ -432,6 +435,7 @@ img { max-width: 100%; display: block; }
   font-weight: 600;
   display: flex;
   flex-direction: column;
+  pointer-events: none;
 }
 .shot-cat {
   font-size: 0.75rem;
@@ -440,64 +444,11 @@ img { max-width: 100%; display: block; }
   opacity: 0.85;
   font-weight: 500;
 }
-.shot::after {
-  content: "Photo coming soon";
-  position: absolute;
-  top: 1rem; left: 1rem;
-  padding: 0.25rem 0.6rem;
-  background: rgb(0 0 0 / 0.45);
-  color: #fff;
-  font-size: 0.75rem;
-  border-radius: 999px;
-}
-.shot:has(img)::after { display: none; }
-
-/* Placeholder patterns */
-.ph-tile {
-  background:
-    linear-gradient(90deg, #c9c2b6 2px, transparent 2px) 0 0 / 90px 90px,
-    linear-gradient(#c9c2b6 2px, transparent 2px) 0 0 / 90px 90px,
-    linear-gradient(135deg, #ddd5c8, #c9bfb0);
-}
-.ph-tile-2 {
-  background:
-    conic-gradient(#3a3f45 25%, #d6d1c8 0 50%, #3a3f45 0 75%, #d6d1c8 0) 0 0 / 70px 70px;
-}
-.ph-bath {
-  background:
-    linear-gradient(90deg, #cfd8dc 2px, transparent 2px) 0 0 / 60px 30px,
-    linear-gradient(90deg, #cfd8dc 2px, transparent 2px) 30px 15px / 60px 30px,
-    linear-gradient(#cfd8dc 2px, transparent 2px) 0 0 / 60px 15px,
-    #dfe3e2;
-}
-.ph-bath-2 {
-  background:
-    linear-gradient(90deg, #4c5b55 2px, transparent 2px) 0 0 / 40px 40px,
-    linear-gradient(#4c5b55 2px, transparent 2px) 0 0 / 40px 40px,
-    linear-gradient(160deg, #6f8a80, #3e5a50);
-}
-.ph-pool {
-  background:
-    radial-gradient(ellipse 30px 12px at 30% 40%, rgb(255 255 255 / 0.35), transparent),
-    radial-gradient(ellipse 50px 14px at 70% 25%, rgb(255 255 255 / 0.3), transparent),
-    radial-gradient(ellipse 40px 10px at 55% 70%, rgb(255 255 255 / 0.3), transparent),
-    linear-gradient(160deg, #5fd0e0, #1186a6);
-}
-.ph-pool-2 {
-  background:
-    linear-gradient(#dcd3c4 0 18%, transparent 18%),
-    repeating-linear-gradient(90deg, #1b6f8a 0 22px, #2b8fb0 22px 24px) 0 0 / 100% 26% no-repeat,
-    radial-gradient(ellipse 60px 14px at 40% 60%, rgb(255 255 255 / 0.3), transparent),
-    radial-gradient(ellipse 80px 16px at 75% 80%, rgb(255 255 255 / 0.25), transparent),
-    linear-gradient(170deg, #3cc0d6, #0d6c8c);
-}
-
 @media (max-width: 820px) {
-  .gallery { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 200px; }
-  .shot.wide { grid-column: auto; }
+  .gallery { columns: 2; }
 }
 @media (max-width: 540px) {
-  .gallery { grid-template-columns: 1fr; }
+  .gallery { columns: 1; }
 }
 
 /* =========================================================================
@@ -665,4 +616,44 @@ img { max-width: 100%; display: block; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
+}
+
+/* =========================================================================
+   Photo viewer (click a gallery photo)
+   ========================================================================= */
+.lightbox {
+  width: 100%; height: 100%;
+  max-width: 100%; max-height: 100%;
+  margin: 0; padding: 0;
+  border: 0;
+  background: rgb(15 12 10 / 0.92);
+  color: #fff;
+}
+.lightbox[open] { display: grid; place-items: center; }
+.lightbox figure { margin: 0; text-align: center; padding: 3.5rem 4rem 1.5rem; }
+.lightbox img {
+  max-width: min(92vw, 1400px);
+  max-height: 80vh;
+  width: auto; height: auto;
+  border-radius: var(--radius-small);
+}
+.lightbox figcaption { margin-top: 0.75rem; font-weight: 600; }
+.lightbox button {
+  position: absolute;
+  background: rgb(255 255 255 / 0.12);
+  color: #fff;
+  border: 0;
+  border-radius: 999px;
+  width: 3rem; height: 3rem;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.lightbox button:hover, .lightbox button:focus-visible { background: rgb(255 255 255 / 0.25); }
+.lb-close { top: 1rem; right: 1rem; }
+.lb-prev { left: 1rem; top: 50%; transform: translateY(-50%); }
+.lb-next { right: 1rem; top: 50%; transform: translateY(-50%); }
+@media (max-width: 600px) {
+  .lightbox figure { padding: 4rem 0.5rem 1rem; }
+  .lb-prev, .lb-next { top: auto; bottom: 1rem; transform: none; }
 }

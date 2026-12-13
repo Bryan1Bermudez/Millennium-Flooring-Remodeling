@@ -17,13 +17,14 @@ and the names of the companies he's subcontracted for (needs their OK).
 ## ❓ Questions to confirm
 - [ ] **Service area.** "South Florida" is a guess from the 786 / 954 area codes. Which cities or counties?
 - [ ] **Licensed and insured?** If yes, the license number. (The site doesn't claim it until confirmed.)
-- [ ] **Pools.** What exactly does he do: full builds, or tile, coping and decks, or repairs? Since when?
+- [x] **Pools.** He builds pools from scratch (forms, rebar, shell, tile, coping, decks). Still unknown: since when?
 - [ ] **Hours**, and is texting OK?
 - [ ] Is it OK to mention the engineering degree and Cuba in the About section?
 - [ ] Does he do plumbing and fixtures himself, or tile and finish work only?
 
 ## 📸 Photos (most important)
-- [ ] **10–20 photos of finished work**: a mix of floors, bathrooms and pools
+- [x] **10 bathroom / floor photos** added to the gallery (Dec 2026)
+- [ ] **Pool photos** (sent in chat, still need to be added)
 - [ ] **Before and after** pairs, if any
 - [ ] A **photo of Jacinto** (on the job is great)
 - [ ] For each photo: what it was and roughly where (e.g. "Master shower, Doral")
