@@ -1,29 +1,43 @@
-# Father's Business Website
+# Millennium Flooring Remodeling
 
-Website for a family construction business specializing in **floor tile**, **bathroom remodels**, and (new) **pools**.
+Website for Jacinto Bermudez's business: **floor tile**, **bathroom remodels** and **pools built from scratch** in South Florida.
 
-Status: **draft.** Design chosen and basic business info filled in. Photos, reviews, service area and a few details are still placeholders. See [`CONTENT-NEEDED.md`](CONTENT-NEEDED.md).
+**Live site:** https://bryan1bermudez.github.io/Millennium-Flooring-Remodeling/
+
+## Design: "The Wall"
+
+The whole site is laid out like a tiled wall: photos and colored tiles on a grid, with light
+"grout" gaps between them. Colors are terracotta, navy, sand and pool blue. Headings use
+Rozha One and body text uses Work Sans. To tweak colors or fonts, edit the variables in the
+`:root` block at the top of `css/styles.css`.
 
 ## How it's built
 
-Plain HTML, CSS and JavaScript. No build tools and nothing to install, so it's easy to edit and free to host.
+Plain HTML, CSS and JavaScript, plus one small Python script that writes the two pages.
 
 ```
-index.html          the whole site (one page with sections)
-css/styles.css      all styling (colors and fonts are variables at the top)
-js/main.js          mobile menu, gallery filter, contact form
-images/             put real project photos here
-mockups/            screenshots of the design
-CONTENT-NEEDED.md   checklist of info to collect
+build.py            writes index.html and work.html (edit this, not the .html files)
+css/styles.css      all styling
+js/main.js          photo viewer, work filters, contact form
+images/             project photos (.webp), favicon, share image
+marketing/          QR code and printable 4x6 QR card
+CONTENT-NEEDED.md   checklist of info still to collect
 ```
 
-### Page sections
-Header, Hero, Services (Tile / Bathrooms / Pools), Why Us, Project Gallery (with filters),
-How It Works, About the Owner, Reviews, Contact form + info, Footer.
+Pages:
+- `index.html`: home (the wall, services, about, how it works, contact)
+- `work.html`: every project photo, with filters
 
-## Viewing it
+## Adding photos
 
-Double-click `index.html` to open it in a browser. Or run a tiny local server:
+1. Compress the photo to WebP (max 1400px on the long side) and put it in `images/`.
+2. Add a line to the `PHOTOS` list in `build.py` (file name, tile size, category, caption, alt text, width, height, show on home page or not).
+3. Add the file name to `WORK_ORDER` where you want it to appear on the Work page.
+4. Run `python3 build.py`.
+
+Categories: `tile`, `bath`, `pool`.
+
+## Viewing it locally
 
 ```bash
 python3 -m http.server 8000
@@ -31,47 +45,19 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000.
 
-### Preview trick
-Add `?todo` to the address (`index.html?todo`) to highlight every placeholder still waiting on real info.
+## Publishing
 
-## Design
-
-The **Craftsman** direction was chosen: warm terracotta, cream and deep green, with Fraunces
-(serif) headings and Source Sans 3 body text. To tweak colors or fonts, edit the variables in
-the `:root` block at the top of `css/styles.css`. Screenshots are in [`mockups/`](mockups/).
-
-## Adding real photos
-
-Put photos in `images/` (compress them first, under ~300 KB each is ideal), then replace a
-placeholder in the gallery:
-
-```html
-<figure class="shot wide" data-cat="tile">
-  <img src="images/kitchen-floor.jpg" alt="Large-format porcelain tile kitchen floor">
-  <figcaption><span class="shot-cat">Floor Tile</span>Kitchen floor, Springfield</figcaption>
-</figure>
-```
-
-`data-cat` must be `tile`, `bath`, or `pool` so the filter buttons work.
-
-## Live site (GitHub Pages)
-
-**https://bryan1bermudez.github.io/Father-s-business-website--bryan/**
-
-GitHub Pages serves the **`gh-pages`** branch. To publish changes, update `main` and then push it to `gh-pages`:
+GitHub Pages serves the **`gh-pages`** branch. To publish, commit to `main` and push it to both branches:
 
 ```bash
 git push origin main main:gh-pages
 ```
 
-A custom domain (e.g. `millenniumflooring.com`, about $10–20 a year) can be connected later under **Settings → Pages**.
+A custom domain (for example `millenniumflooring.com`, about $10–20 a year) can be connected later under **Settings → Pages**.
 
 ## Still to do
-- [ ] Fill in real business info (see `CONTENT-NEEDED.md`)
-- [x] Choose a design direction (Craftsman)
-- [x] Add real project photos (10 bathroom photos)
-- [ ] Add pool photos and an owner photo
+- [ ] Pool photos and an owner photo
+- [ ] Real customer reviews
 - [ ] Connect the contact form to an email service (e.g. [Formspree](https://formspree.io), free tier)
-- [ ] Logo (or keep the tile icon)
 - [ ] Google Business Profile, linked from the site
 - [ ] Optional: Spanish version of the site
