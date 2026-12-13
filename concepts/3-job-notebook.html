@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Concept 3: Job Notebook | Millennium Flooring Remodeling</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Libre+Franklin:wght@400;800;900&display=swap" rel="stylesheet">
+<style>
+/* Concept 3 — "Job Notebook": split screen. Left side never moves: the name,
+   standing tall, and the phone. Right side scrolls like his job notebook:
+   taped-in photos on graph paper with pencil notes in the margins. */
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:clip}
+body{margin:0;font:16px/1.55 "Libre Franklin",system-ui,sans-serif;color:#1c2a3a;background:#1c2a3a;overflow-x:clip}
+a{color:inherit}
+.split{display:grid;grid-template-columns:42% 58%}
+.left{position:sticky;top:0;height:100vh;background:#1c2a3a;color:#f4efe4;padding:36px 40px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.left h1{margin:0;font-weight:900;text-transform:uppercase;font-size:clamp(48px,7.4vw,124px);line-height:.84;letter-spacing:-.02em}
+.left h1 span{display:block;color:#f2b33d}
+.left p{max-width:34ch;color:#c9cfd6;margin:18px 0 0}
+.tel{font-weight:900;font-size:clamp(28px,3.2vw,46px);text-decoration:none;color:#f2b33d;display:block;line-height:1}
+.left small{color:#c9cfd6}
+.links{display:flex;gap:18px;font-weight:800;margin-top:14px}
+.right{background:#f6f3ea;
+  background-image:linear-gradient(#d9e3ec 1px,transparent 1px),linear-gradient(90deg,#d9e3ec 1px,transparent 1px);
+  background-size:24px 24px;padding:64px 56px 120px}
+.hand{font-family:Caveat,cursive;font-weight:700;color:#2b55a1}
+.date{font-size:28px;margin:0 0 26px}
+.entry{position:relative;margin:0 0 96px;max-width:620px}
+.entry:nth-child(even){margin-left:auto}
+.photo{position:relative;background:#fff;padding:12px 12px 14px;box-shadow:0 8px 24px #1c2a3a22;transform:rotate(-1.2deg)}
+.entry:nth-child(even) .photo{transform:rotate(1.4deg)}
+.photo img{display:block;width:100%;max-height:560px;object-fit:cover}
+.photo::before,.photo::after{content:"";position:absolute;width:110px;height:28px;background:#f2e6b3cc;top:-12px}
+.photo::before{left:-18px;transform:rotate(-28deg)}.photo::after{right:-18px;transform:rotate(24deg)}
+.note{font-size:clamp(24px,2.2vw,30px);line-height:1.1;margin:18px 8px 0;max-width:30ch}
+.note u{text-decoration-color:#e0503a;text-decoration-thickness:3px}
+.arrow{position:absolute;right:-30px;top:30%;font-size:40px;transform:rotate(-15deg)}
+@media(max-width:860px){
+  .split{grid-template-columns:1fr}
+  .left{position:relative;height:auto;min-height:0;padding:28px 22px 36px;gap:28px}
+  .right{padding:48px 22px 80px}
+  .arrow{display:none}
+}
+</style>
+</head>
+<body>
+<div class="split">
+  <aside class="left">
+    <div>
+      <h1>Millen&shy;nium <span>Flooring</span>Remod&shy;eling</h1>
+      <p>Twenty years of floors, bathrooms and pools, built by hand by Jacinto Bermudez. These are his notes from the job.</p>
+    </div>
+    <div>
+      <a class="tel" href="tel:+17868738233">786-873-8233</a>
+      <small>Call or text · Free estimates · Se habla español</small>
+      <div class="links"><a href="#">All work</a><a href="#">Pools</a><a href="#">About</a></div>
+    </div>
+  </aside>
+  <main class="right">
+    <article class="entry">
+      <p class="date hand">Master bath — gray stone shower</p>
+      <div class="photo"><img src="../images/master-bath-gray-stone-shower.webp" alt="Master bath with gray stone shower"></div>
+      <p class="note hand">Stone runs floor to ceiling, slider glass. Floor is <u>large-format</u>, one plane, no lippage.</p>
+    </article>
+    <article class="entry">
+      <p class="date hand">Powder room — geometric glass tile</p>
+      <div class="photo"><img src="../images/geometric-tile-powder-room.webp" alt="Powder room in geometric glass tile"></div>
+      <p class="note hand">Every diamond lines up at the corner. <u>Gold inlay</u> on every piece.</p>
+      <span class="arrow hand">↙</span>
+    </article>
+    <article class="entry">
+      <p class="date hand">Curbless shower — linear drain</p>
+      <div class="photo"><img src="../images/linear-drain-shower-floor.webp" alt="Curbless shower with linear drain"></div>
+      <p class="note hand">Floor slopes to the drain, <u>no curb</u> to step over.</p>
+    </article>
+    <article class="entry">
+      <p class="date hand">Marble walk-in — full-height niche</p>
+      <div class="photo"><img src="../images/marble-shower-glass-enclosure.webp" alt="Marble-look walk-in shower"></div>
+      <p class="note hand">Book-matched slabs. The niche runs the <u>full height</u> of the wall.</p>
+    </article>
+    <article class="entry">
+      <p class="date hand">Vaulted shower — wood-look tile</p>
+      <div class="photo"><img src="../images/wood-look-shower-vaulted.webp" alt="Wood-look tile shower under vaulted ceiling"></div>
+      <p class="note hand">Tile follows the roof pitch all the way up. <u>Cut to the angle.</u></p>
+    </article>
+  </main>
+</div>
+</body>
+</html>
