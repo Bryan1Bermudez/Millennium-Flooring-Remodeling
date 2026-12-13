@@ -107,9 +107,18 @@
       }
       if (!form.getAttribute("action")) {
         e.preventDefault();
+        // No form service yet: open the visitor's email app with the request filled in.
+        const v = (n) => (form.elements[n] ? form.elements[n].value.trim() : "");
+        const body =
+          "Name: " + v("name") + "\nPhone: " + v("phone") + "\nEmail: " + v("email") +
+          "\nService: " + v("service") + "\n\n" + v("message");
+        window.location.href =
+          "mailto:Jacintobermudez@yahoo.es?subject=" +
+          encodeURIComponent("Free estimate request: " + v("service")) +
+          "&body=" + encodeURIComponent(body);
         status.textContent =
-          "Thanks! (Demo only: the form isn't connected yet. Please call or email for now.)";
-        form.reset();
+          "Your email app should open with your request filled in. Just press Send. " +
+          "Or call or text 786-873-8233.";
       }
     });
   }
