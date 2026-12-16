@@ -51,7 +51,6 @@ A custom domain (for example `millenniumflooring.com`, about $10–20 a year) ca
 
 ## Still to do
 - [x] Pool photos
-- [ ] An owner photo
 - [ ] Real customer reviews
 - [ ] Connect the contact form to an email service (e.g. [Formspree](https://formspree.io), free tier)
 - [ ] Google Business Profile, linked from the site

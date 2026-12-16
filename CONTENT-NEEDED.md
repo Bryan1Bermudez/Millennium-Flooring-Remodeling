@@ -43,6 +43,5 @@ Tips: horizontal photos, good daylight, clean site, no customers' faces or house
 - [ ] Spanish version of the site
 
 ## Hidden until ready
-- **About the owner** section is hidden in `index.html` (search for `HIDDEN`). Show it again once there's a photo of Jacinto.
 - **Reviews** section is hidden the same way. Show it again once there are 3 real reviews.
 - **Hours** line in Contact is commented out until hours are confirmed.
